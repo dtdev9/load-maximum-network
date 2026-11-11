@@ -1,3 +1,4 @@
+import utils.session
 import numpy as np
 import osmnx as ox
 import networkx as nx
